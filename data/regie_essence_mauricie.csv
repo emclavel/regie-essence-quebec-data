@@ -1,10 +1,10 @@
 Nom,Banniere,Adresse,Region,Code_postal,Latitude,Longitude,Prix_regulier,Prix_super,Prix_diesel,rang_region,highlight_carte,is_ghost,date_import
-9107-5838 Québec inc.,Harnois,"830 rue Notre-Dame, Saint-Narcisse",Mauricie,G0X 2Y0,46.55561,-72.48539,147.9,173.9,254.9,1,oui,1,2026-12-01 23:01
-9188-5152 QUEBEC INC,Ultramar,"340 Rang 3, SAINT-NARCISSE",Mauricie,G0X 2Y0,46.54542,-72.497628,147.9,174.9,254.9,1,oui,1,2026-12-01 23:01
-9331-6792 QUEBEC INC,Ultramar,"1690 rue Saint-Maurice, Trois-Rivières",Mauricie,G8V 1W5,46.398945,-72.533476,147.9,174.9,249.9,1,oui,1,2026-12-01 23:01
-9342-2467 Quebec Inc.,Crevier,"2085 boul. Thibeau, Trois-Rivières",Mauricie,G8T 9P3,46.405271,-72.574968,147.9,174.9,259.9,1,oui,1,2026-12-01 23:01
-Couche-Tard #253,Esso,"915 boul. Thibeau, Trois-Rivières",Mauricie,G8T 7B1,46.38991,-72.552593,147.9,174.9,,1,oui,1,2026-12-01 23:01
-ghost_north,,,Mauricie,,49.0016,-73.70585,,,,,,0,2026-12-01 23:01
-ghost_south,,,Mauricie,,46.1512,-73.70585,,,,,,0,2026-12-01 23:01
-ghost_west,,,Mauricie,,47.57640000000001,-75.5211,,,,,,0,2026-12-01 23:01
-ghost_east,,,Mauricie,,47.57640000000001,-71.8906,,,,,,0,2026-12-01 23:01
+9331-6792 QUEBEC INC,Ultramar,"1690 rue Saint-Maurice, Trois-Rivières",Mauricie,G8V 1W5,46.398945,-72.533476,145.9,172.9,249.9,1,oui,1,2026-12-02 23:38
+9342-2467 Quebec Inc.,Crevier,"2085 boul. Thibeau, Trois-Rivières",Mauricie,G8T 9P3,46.405271,-72.574968,145.9,172.9,259.9,1,oui,1,2026-12-02 23:38
+Couche-Tard #253,Esso,"915 boul. Thibeau, Trois-Rivières",Mauricie,G8T 7B1,46.38991,-72.552593,145.9,172.9,,1,oui,1,2026-12-02 23:38
+COUCHE-TARD INC,Ultramar,"530 rue Barkoff, Trois-Rivières",Mauricie,G8T 9P5,46.375786,-72.552707,145.9,172.9,,1,oui,1,2026-12-02 23:38
+Dépanneur Jessica et Mathieu Inc.,Harnois,"951 rue Notre-Dame, Trois-Rivières",Mauricie,G0X 2X0,46.45146,-72.50741,145.9,171.9,249.9,1,oui,1,2026-12-02 23:38
+ghost_north,,,Mauricie,,49.0016,-73.70585,,,,,,0,2026-12-02 23:38
+ghost_south,,,Mauricie,,46.1512,-73.70585,,,,,,0,2026-12-02 23:38
+ghost_west,,,Mauricie,,47.57640000000001,-75.5211,,,,,,0,2026-12-02 23:38
+ghost_east,,,Mauricie,,47.57640000000001,-71.8906,,,,,,0,2026-12-02 23:38

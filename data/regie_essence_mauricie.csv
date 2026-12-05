@@ -1,10 +1,10 @@
 Nom,Banniere,Adresse,Region,Code_postal,Latitude,Longitude,Prix_regulier,Prix_super,Prix_diesel,rang_region,highlight_carte,is_ghost,date_import
-Costco Trois-Rivières-Ouest,Costco,"3000 boul. des Récollets, Trois-Rivières",Mauricie,G9A 6J2,46.329974,-72.571278,142.9,162.9,,1,oui,1,2026-12-04 17:20
-9331-6792 QUEBEC INC,Ultramar,"1690 rue Saint-Maurice, Trois-Rivières",Mauricie,G8V 1W5,46.398945,-72.533476,145.9,172.9,249.9,2,,1,2026-12-04 17:20
-9342-2467 Quebec Inc.,Crevier,"2085 boul. Thibeau, Trois-Rivières",Mauricie,G8T 9P3,46.405271,-72.574968,145.9,172.9,259.9,2,,1,2026-12-04 17:20
-Couche-Tard #1143,Esso,"380 boul. Thibeau, Trois-Rivières",Mauricie,G8T 6Y4,46.375487,-72.537439,145.9,172.9,255.9,2,,1,2026-12-04 17:20
-Couche-Tard #253,Esso,"915 boul. Thibeau, Trois-Rivières",Mauricie,G8T 7B1,46.38991,-72.552593,145.9,172.9,,2,,1,2026-12-04 17:20
-ghost_north,,,Mauricie,,49.0016,-73.70585,,,,,,0,2026-12-04 17:20
-ghost_south,,,Mauricie,,46.1512,-73.70585,,,,,,0,2026-12-04 17:20
-ghost_west,,,Mauricie,,47.57640000000001,-75.5211,,,,,,0,2026-12-04 17:20
-ghost_east,,,Mauricie,,47.57640000000001,-71.8906,,,,,,0,2026-12-04 17:20
+Costco Trois-Rivières-Ouest,Costco,"3000 boul. des Récollets, Trois-Rivières",Mauricie,G9A 6J2,46.329974,-72.571278,142.9,162.9,,1,oui,1,2026-12-04 23:05
+9331-6792 QUEBEC INC,Ultramar,"1690 rue Saint-Maurice, Trois-Rivières",Mauricie,G8V 1W5,46.398945,-72.533476,145.9,172.9,249.9,2,,1,2026-12-04 23:05
+9342-2467 Quebec Inc.,Crevier,"2085 boul. Thibeau, Trois-Rivières",Mauricie,G8T 9P3,46.405271,-72.574968,145.9,172.9,259.9,2,,1,2026-12-04 23:05
+Couche-Tard #1143,Esso,"380 boul. Thibeau, Trois-Rivières",Mauricie,G8T 6Y4,46.375487,-72.537439,145.9,172.9,255.9,2,,1,2026-12-04 23:05
+Couche-Tard #253,Esso,"915 boul. Thibeau, Trois-Rivières",Mauricie,G8T 7B1,46.38991,-72.552593,145.9,172.9,,2,,1,2026-12-04 23:05
+ghost_north,,,Mauricie,,49.0016,-73.70585,,,,,,0,2026-12-04 23:05
+ghost_south,,,Mauricie,,46.1512,-73.70585,,,,,,0,2026-12-04 23:05
+ghost_west,,,Mauricie,,47.57640000000001,-75.5211,,,,,,0,2026-12-04 23:05
+ghost_east,,,Mauricie,,47.57640000000001,-71.8906,,,,,,0,2026-12-04 23:05

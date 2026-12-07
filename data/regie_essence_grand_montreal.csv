@@ -1,26 +1,26 @@
 Nom,Banniere,Adresse,Region,Code_postal,Latitude,Longitude,Prix_regulier,Prix_super,Prix_diesel,rang_region,highlight_carte,is_ghost,date_import
-DÉPANNEUR MTO INC,Petro-Canada,"601 J.-Oswald-Forest , Saint-Roch-de-l'Achigan",Lanaudière,J0K 3H0,45.825556,-73.602705,132.3,159.9,240.9,1,oui,1,2026-12-06 16:05
-9438-3403 Québec Inc.,Harnois,"1219 rue Principale, Saint-Roch-de-l'Achigan",Lanaudière,J0K 3H0,45.85505,-73.592845,132.9,158.9,240.9,2,,1,2026-12-06 16:05
-BCP IV Service Station LP,Mobil,"1115 rue Saint-Isidore, Saint-Lin–Laurentides",Lanaudière,J5M 2V5,45.866693,-73.756351,133.7,159.9,243.2,3,,1,2026-12-06 16:05
-9189-0509 QUEBEC INC,Ultramar,"648 Rang du Ruisseau des Anges sud, SAINT-ROCH-DE-L'ACHIGAN",Lanaudière,J0K 3H0,45.832754,-73.641681,134.4,162.9,243.9,4,,1,2026-12-06 16:05
-9395-0368 Québec Inc.,Harnois,"47 rte 337, Sainte-Julienne",Lanaudière,J0K 2T0,45.896282,-73.755782,134.4,160.9,243.9,4,,1,2026-12-06 16:05
-9363-3691 Quebec Inc,Shell,"130 rue Maple, Grenville",Laurentides,J0V 1J0,45.630004,-74.589562,131.9,159.9,252.9,1,oui,1,2026-12-06 16:05
-9560 - 9319 Quebec Inc.,Ultramar,"13 rue Maple, GRENVILLE",Laurentides,J0V 1J0,45.622231,-74.593642,131.9,158.9,240.9,1,oui,1,2026-12-06 16:05
-Esso Grenville,Esso,"54 rue Maple, Grenville",Laurentides,J0V 1J0,45.625406,-74.592135,131.9,158.9,237.9,1,oui,1,2026-12-06 16:05
-Filgo Grenville,Petro-Canada,"40 rue Maple, Grenville",Laurentides,J0V 1J0,45.624314,-74.593235,131.9,158.9,240.9,1,oui,1,2026-12-06 16:05
-Shell,Shell,"1868 rte 148, Grenville-sur-la-Rouge",Laurentides,J0V 1B0,45.652039,-74.626681,131.9,157.9,237.9,1,oui,1,2026-12-06 16:05
-Costco Laval,Costco,"2999 aut. 440, Laval",Laval,H7P 5P4,45.574157,-73.756979,146.9,166.9,,1,oui,1,2026-12-06 16:05
-Harnois Énergies Inc.,Esso,"2025 boul. Arthur-Sauvé, Laval",Laval,H7R 3W8,45.553575,-73.869756,150.9,176.9,249.9,2,,1,2026-12-06 16:05
-KEVIN PERREAULT,Ultramar,"4980 Boul. Arthur-Sauvé, LAVAL",Laval,H7R 3X1,45.551476,-73.868973,150.9,177.9,,2,,1,2026-12-06 16:05
-9109-9861 QUEBEC INC,Petro-Canada,"1622 Masson , Laval",Laval,H7E 4P2,45.646176,-73.64265,153.9,180.9,236.9,4,,1,2026-12-06 16:05
-9141-3336 Québec Inc.,Esso,"1155 boul. Saint-Martin ouest, Laval",Laval,H7S 1M8,45.571228,-73.722945,153.9,179.9,,4,,1,2026-12-06 16:05
-BCP IV Service Station LP,Mobil,"220 boul. Omer-Marcil, Saint-Jean-sur-Richelieu",Montérégie,J2W 2V1,45.332991,-73.292005,134.9,160.9,247.9,1,oui,1,2026-12-06 16:05
-2964-3723 quebec inc,Pétroles Maurice,"223 boul. Saint-Luc, Saint-Jean-sur-Richelieu",Montérégie,J2W 1C6,45.351932,-73.292317,135.9,160.9,227.9,2,,1,2026-12-06 16:05
-9182-1819 QUEBEC INC,Petro-Canada,"475 du Séminaire nord, Saint-Jean-sur-Richelieu",Montérégie,J3B 5L5,45.314722,-73.264368,135.9,163.9,244.9,2,,1,2026-12-06 16:05
-9353-0830 Québec inc.,Shell,"225 boul. Industriel, Saint-Jean-sur-Richelieu",Montérégie,J3B 4S5,45.306535,-73.283416,135.9,163.9,249.9,2,,1,2026-12-06 16:05
-9363-6520 Québec Inc.,Shell,"1315 boul. Douglas, Saint-Jean-sur-Richelieu",Montérégie,J2W 0J2,45.342184,-73.284764,135.9,163.9,249.9,2,,1,2026-12-06 16:05
-9246-1581 QUEBEC INC.,Crevier,"4220 Boul. Saint-Jean, Dollard-des-Ormeaux",Montréal,H9G 2S3,45.479646,-73.842311,150.9,177.9,,1,oui,1,2026-12-06 16:05
-Costco Montréal Centre,Costco,"300 rue Bridge, Montréal",Montréal,H3K 2C3,45.485765,-73.553519,151.9,171.9,,2,,1,2026-12-06 16:05
-Costco Anjou CB,Costco,"7373 rue Bombardier, Montréal",Montréal,H1J 2V2,45.609067,-73.585462,152.9,172.9,,3,,1,2026-12-06 16:05
-Couche-Tard #1254,Esso,"8732 rue Sherbrooke est, Montréal",Montréal,H1L 1C3,45.604786,-73.529673,152.9,179.9,,3,,1,2026-12-06 16:05
-Couche-Tard #1264,Esso,"8265 rue Hochelaga, Montréal",Montréal,H1L 2L4,45.596977,-73.522888,152.9,179.9,255.9,3,,1,2026-12-06 16:05
+DÉPANNEUR MTO INC,Petro-Canada,"601 J.-Oswald-Forest , Saint-Roch-de-l'Achigan",Lanaudière,J0K 3H0,45.825556,-73.602705,132.3,159.9,240.9,1,oui,1,2026-12-06 22:00
+9438-3403 Québec Inc.,Harnois,"1219 rue Principale, Saint-Roch-de-l'Achigan",Lanaudière,J0K 3H0,45.85505,-73.592845,132.9,158.9,240.9,2,,1,2026-12-06 22:00
+BCP IV Service Station LP,Mobil,"1115 rue Saint-Isidore, Saint-Lin–Laurentides",Lanaudière,J5M 2V5,45.866693,-73.756351,133.1,159.9,243.2,3,,1,2026-12-06 22:00
+Couche-Tard #1083,Couche-Tard,"994 rue Saint-Isidore, Saint-Lin–Laurentides",Lanaudière,J5M 2V1,45.861177,-73.757659,133.8,160.9,243.9,4,,1,2026-12-06 22:00
+DEPANNEUR MALINA INC,Ultramar,"135 route 335, Saint-Lin–Laurentides",Lanaudière,J5M 2G2,45.820897,-73.760176,133.8,162.9,243.9,4,,1,2026-12-06 22:00
+9363-3691 Quebec Inc,Shell,"130 rue Maple, Grenville",Laurentides,J0V 1J0,45.630004,-74.589562,131.9,159.9,252.9,1,oui,1,2026-12-06 22:00
+9560 - 9319 Quebec Inc.,Ultramar,"13 rue Maple, GRENVILLE",Laurentides,J0V 1J0,45.622231,-74.593642,131.9,158.9,240.9,1,oui,1,2026-12-06 22:00
+Esso Grenville,Esso,"54 rue Maple, Grenville",Laurentides,J0V 1J0,45.625406,-74.592135,131.9,158.9,237.9,1,oui,1,2026-12-06 22:00
+Filgo Grenville,Petro-Canada,"40 rue Maple, Grenville",Laurentides,J0V 1J0,45.624314,-74.593235,131.9,158.9,240.9,1,oui,1,2026-12-06 22:00
+Shell,Shell,"1868 rte 148, Grenville-sur-la-Rouge",Laurentides,J0V 1B0,45.652039,-74.626681,131.9,157.9,237.9,1,oui,1,2026-12-06 22:00
+Costco Laval,Costco,"2999 aut. 440, Laval",Laval,H7P 5P4,45.574157,-73.756979,146.9,166.9,,1,oui,1,2026-12-06 22:00
+9102-7342 QUEBEC INC,Petro-Canada,"3163 Dagenais ouest, Laval",Laval,H7P 1V2,45.579458,-73.797537,148.9,175.9,236.9,2,,1,2026-12-06 22:00
+9109-9861 QUEBEC INC,Petro-Canada,"1622 Masson , Laval",Laval,H7E 4P2,45.646176,-73.64265,148.9,175.9,236.9,2,,1,2026-12-06 22:00
+9397-0358 QUEBEC INC,Petro-Canada,"251 Samson , Laval",Laval,H7X 3E4,45.522435,-73.800243,148.9,174.9,,2,,1,2026-12-06 22:00
+9397-0358 QUEBEC INC,Petro-Canada,"1498 Curé-Labelle , Laval",Laval,H7V 2W1,45.548558,-73.75724,148.9,175.9,236.9,2,,1,2026-12-06 22:00
+BCP IV Service Station LP,Mobil,"220 boul. Omer-Marcil, Saint-Jean-sur-Richelieu",Montérégie,J2W 2V1,45.332991,-73.292005,134.9,160.9,247.9,1,oui,1,2026-12-06 22:00
+2964-3723 quebec inc,Pétroles Maurice,"223 boul. Saint-Luc, Saint-Jean-sur-Richelieu",Montérégie,J2W 1C6,45.351932,-73.292317,135.9,160.9,227.9,2,,1,2026-12-06 22:00
+9182-1819 QUEBEC INC,Petro-Canada,"475 du Séminaire nord, Saint-Jean-sur-Richelieu",Montérégie,J3B 5L5,45.314722,-73.264368,135.9,163.9,244.9,2,,1,2026-12-06 22:00
+9353-0830 Québec inc.,Shell,"225 boul. Industriel, Saint-Jean-sur-Richelieu",Montérégie,J3B 4S5,45.306535,-73.283416,135.9,163.9,249.9,2,,1,2026-12-06 22:00
+9363-6520 Québec Inc.,Shell,"1315 boul. Douglas, Saint-Jean-sur-Richelieu",Montérégie,J2W 0J2,45.342184,-73.284764,135.9,163.9,249.9,2,,1,2026-12-06 22:00
+9397-0358 QUEBEC INC,Petro-Canada,"17100 Félix-Leclerc (voie de service) , Kirkland",Montréal,H9J 2M5,45.450272,-73.861744,145.9,172.9,236.9,1,oui,1,2026-12-06 22:00
+9397-0358 QUEBEC INC,Petro-Canada,"2201 Félix-Leclerc (voie de service) nord, Dorval",Montréal,H9P 1J4,45.48306,-73.78861,145.9,172.9,236.9,1,oui,1,2026-12-06 22:00
+9391-7466 QUEBEC INC,Ultramar,"1650 rue Notre-Dame, MONTRÉAL",Montréal,H8S 2E6,45.435245,-73.678822,146.9,173.9,,3,,1,2026-12-06 22:00
+EQUIPE DE C INC,Petro-Canada,"7250 Saint-Jacques ouest, Montréal",Montréal,H4B 1V3,45.454907,-73.632543,146.9,173.9,236.9,3,,1,2026-12-06 22:00
+EQUIPE DE C INC,Petro-Canada,"440 32 est, Montréal",Montréal,H8T 1Y3,45.437906,-73.691421,147.9,174.9,236.9,5,,1,2026-12-06 22:00

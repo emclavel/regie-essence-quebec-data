@@ -1,15 +1,15 @@
 Nom,Banniere,Adresse,Region,Code_postal,Latitude,Longitude,Prix_regulier,Prix_super,Prix_diesel,rang_region,highlight_carte,is_ghost,date_import
-La Société Canadian Tire Ltée,Canadian Tire,"11095 boul. Henri-Bourassa, Québec",Capitale-Nationale,G1G 3X8,46.873205,-71.280184,131.7,156.7,,1,oui,1,2026-12-30 10:48
-Costco Québec,Costco,"440 rue Bouvier, Québec",Capitale-Nationale,G2J 1E3,46.839565,-71.269263,131.9,151.9,,2,,1,2026-12-30 10:48
-Costco Sainte-Foy,Costco,"3233 av. Watt, Québec",Capitale-Nationale,G1X 4W2,46.780325,-71.328438,131.9,151.9,,2,,1,2026-12-30 10:48
-Couche-Tard #502,Irving,"14045 boul. Henri-Bourassa, Québec",Capitale-Nationale,G1G 3Y9,46.879626,-71.286472,132.3,159.9,221.9,4,,1,2026-12-30 10:48
-Dépanneur Sprint (boul. Henri-Bourassa),Petro-Canada,"13030 boul. Henri-Bourassa, Québec",Capitale-Nationale,G1G 3Y7,46.876952,-71.282851,132.3,157.3,217.9,4,,1,2026-12-30 10:48
-Costco Lévis,Costco,"1160 rue De la concorde, Lévis",Chaudière-Appalaches,G6W 0M4,46.730502,-71.263686,131.9,151.9,,1,oui,1,2026-12-30 10:48
-DEP DU PONT ST-LAMBERT INC,Ultramar,"1142 rue du Pont, SAINT-LAMBERT-DE-LAUZON",Chaudière-Appalaches,G0S 2W0,46.587748,-71.211407,131.9,158.9,,1,oui,1,2026-12-30 10:48
-"Dépanneur Voisin, Alimentation L. Buteau & Fils inc.",Shell,"1276 rue Pont, Saint-Lambert-de-Lauzon",Chaudière-Appalaches,G0S 2W0,46.594267,-71.202867,131.9,159.9,217.9,1,oui,1,2026-12-30 10:48
-Harnois Énergies inc.,Esso,"1144 rue Bellevue, Saint-Lambert-de-Lauzon",Chaudière-Appalaches,G0S 2W0,46.585072,-71.216575,131.9,157.9,217.9,1,oui,1,2026-12-30 10:48
-Harnois Énergies Inc.,Esso,"2061 rang de la Rivière, Saint-Isidore",Chaudière-Appalaches,G0S 2S0,46.545239,-71.140995,131.9,157.9,217.9,1,oui,1,2026-12-30 10:48
-ghost_north,,,Région de Québec,,47.12,-71.25,,,,,,0,2026-12-30 10:48
-ghost_south,,,Région de Québec,,45.0,-71.25,,,,,,0,2026-12-30 10:48
-ghost_west,,,Région de Québec,,46.06,-72.9,,,,,,0,2026-12-30 10:48
-ghost_east,,,Région de Québec,,46.06,-69.6,,,,,,0,2026-12-30 10:48
+La Société Canadian Tire Ltée,Canadian Tire,"11095 boul. Henri-Bourassa, Québec",Capitale-Nationale,G1G 3X8,46.873205,-71.280184,130.9,155.9,,1,oui,1,2026-12-30 16:49
+Couche-Tard #502,Irving,"14045 boul. Henri-Bourassa, Québec",Capitale-Nationale,G1G 3Y9,46.879626,-71.286472,131.1,158.9,221.9,2,,1,2026-12-30 16:49
+Costco Québec,Costco,"440 rue Bouvier, Québec",Capitale-Nationale,G2J 1E3,46.839565,-71.269263,131.9,151.9,,3,,1,2026-12-30 16:49
+Costco Sainte-Foy,Costco,"3233 av. Watt, Québec",Capitale-Nationale,G1X 4W2,46.780325,-71.328438,131.9,151.9,,3,,1,2026-12-30 16:49
+Épicerie St-Ubalde,Sonic,"457 rue Saint-Paul, Saint-Ubalde",Capitale-Nationale,G0A 4L0,46.756968,-72.272702,135.4,159.9,217.9,5,,1,2026-12-30 16:49
+Costco Lévis,Costco,"1160 rue De la concorde, Lévis",Chaudière-Appalaches,G6W 0M4,46.730502,-71.263686,131.9,151.9,,1,oui,1,2026-12-30 16:49
+DEP DU PONT ST-LAMBERT INC,Ultramar,"1142 rue du Pont, SAINT-LAMBERT-DE-LAUZON",Chaudière-Appalaches,G0S 2W0,46.587748,-71.211407,131.9,158.9,,1,oui,1,2026-12-30 16:49
+"Dépanneur Voisin, Alimentation L. Buteau & Fils inc.",Shell,"1276 rue Pont, Saint-Lambert-de-Lauzon",Chaudière-Appalaches,G0S 2W0,46.594267,-71.202867,131.9,159.9,217.9,1,oui,1,2026-12-30 16:49
+Harnois Énergies inc.,Esso,"1144 rue Bellevue, Saint-Lambert-de-Lauzon",Chaudière-Appalaches,G0S 2W0,46.585072,-71.216575,131.9,157.9,217.9,1,oui,1,2026-12-30 16:49
+Harnois Énergies Inc.,Esso,"2061 rang de la Rivière, Saint-Isidore",Chaudière-Appalaches,G0S 2S0,46.545239,-71.140995,131.9,157.9,217.9,1,oui,1,2026-12-30 16:49
+ghost_north,,,Région de Québec,,47.12,-71.25,,,,,,0,2026-12-30 16:49
+ghost_south,,,Région de Québec,,45.0,-71.25,,,,,,0,2026-12-30 16:49
+ghost_west,,,Région de Québec,,46.06,-72.9,,,,,,0,2026-12-30 16:49
+ghost_east,,,Région de Québec,,46.06,-69.6,,,,,,0,2026-12-30 16:49

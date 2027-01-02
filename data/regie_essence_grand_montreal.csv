@@ -1,26 +1,26 @@
 Nom,Banniere,Adresse,Region,Code_postal,Latitude,Longitude,Prix_regulier,Prix_super,Prix_diesel,rang_region,highlight_carte,is_ghost,date_import
-DÉPANNEUR MTO INC,Petro-Canada,"601 J.-Oswald-Forest , Saint-Roch-de-l'Achigan",Lanaudière,J0K 3H0,45.825556,-73.602705,130.4,157.9,221.9,1,oui,1,2027-01-01 17:32
-9438-3403 Québec Inc.,Harnois,"1219 rue Principale, Saint-Roch-de-l'Achigan",Lanaudière,J0K 3H0,45.85505,-73.592845,130.9,156.9,221.9,2,,1,2027-01-01 17:32
-Couche-Tard #1296,Esso,"7260 boul. Laurier, Terrebonne",Lanaudière,J7M 0K6,45.766896,-73.729789,130.9,157.9,211.9,2,,1,2027-01-01 17:32
-Le Paddock - LaPlaine,Paddock,"6700 boul. Laurier, Terrebonne",Lanaudière,J7M 1H1,45.762703,-73.723691,130.9,154.9,211.9,2,,1,2027-01-01 17:32
-BCP IV Service Station LP,Mobil,"1115 rue Saint-Isidore, Saint-Lin–Laurentides",Lanaudière,J5M 2V5,45.866693,-73.756351,131.2,158.9,211.2,5,,1,2027-01-01 17:32
-9140-7544 Quebec Inc,Ultramar,"495 av. Bethany, LACHUTE",Laurentides,J8H 4A6,45.639704,-74.327358,123.9,150.9,221.9,1,oui,1,2027-01-01 17:32
-9560-9319 QUEBEC Inc.,Ultramar,"131 av. de la Providence, LACHUTE",Laurentides,J8H 3L4,45.660537,-74.348901,123.9,150.9,221.9,1,oui,1,2027-01-01 17:32
-BCP IV Service Station LP,Mobil,"367 rue Principale, Lachute",Laurentides,J8H 2Z7,45.655691,-74.343091,123.9,150.9,219.9,1,oui,1,2027-01-01 17:32
-Couche-Tard #1130,Couche-Tard,"446 av. Bethany, Lachute",Laurentides,J8H 4H4,45.641443,-74.329077,123.9,150.9,221.9,1,oui,1,2027-01-01 17:32
-Couche-Tard #1315,Esso,"334 rue des Érables, Brownsburg-Chatham",Laurentides,J8G 2Y2,45.676793,-74.404475,123.9,150.9,221.9,1,oui,1,2027-01-01 17:32
-Super Gaz ltée #801,Super Gaz,"3033 boul. Cartier ouest, Laval",Laval,H7V 1J3,45.542786,-73.726692,134.9,159.9,210.9,1,oui,1,2027-01-01 17:32
-Couche-Tard #1231,Esso,"497 boul. des Prairies, Laval",Laval,H7V 1B6,45.541671,-73.715594,135.9,162.9,221.9,2,,1,2027-01-01 17:32
-Couche-Tard #1238,Esso,"406 boul. Cartier ouest, Laval",Laval,H7N 2K9,45.549495,-73.712069,135.9,162.9,221.9,2,,1,2027-01-01 17:32
-9105-3371 QUEBEC INC.,Shell,"3490 boul. Le Carrefour, Laval",Laval,H7T 3A3,45.562011,-73.757239,136.9,164.9,217.9,4,,1,2027-01-01 17:32
-9105-3371 QUEBEC INC.,Shell,"33 boul. Samson, Laval",Laval,H7X 3R8,45.522193,-73.788064,136.9,164.9,,4,,1,2027-01-01 17:32
-BCP IV Service Station LP,Mobil,"220 boul. Omer-Marcil, Saint-Jean-sur-Richelieu",Montérégie,J2W 2V1,45.332991,-73.292005,129.9,156.9,216.9,1,oui,1,2027-01-01 17:32
-Dépanneur Chez Dan,Esso,"638 rte 219, Hemmingford (village & canton)",Montérégie,J0L 1H0,45.056453,-73.58454,129.9,157.9,205.9,1,oui,1,2027-01-01 17:32
-Dépanneur Lafleur,Shell,"342 rte 219 sud, Hemmingford (village & canton)",Montérégie,J0L 1H0,45.037907,-73.595789,129.9,157.9,205.9,1,oui,1,2027-01-01 17:32
-Pétroles L.D.J. inc.,Harnois,"70 rue de l'Église nord, Lacolle",Montérégie,J0J 1J0,45.087203,-73.372987,129.9,149.9,205.9,1,oui,1,2027-01-01 17:32
-Place Saint Bernard de Lacolle inc.,Esso,"105 ch. Pleasant Valley sud, Saint-Bernard-de-Lacolle",Montérégie,J0J 1V0,45.068058,-73.458484,129.9,156.9,205.9,1,oui,1,2027-01-01 17:32
-9397-0358 QUEBEC INC,Petro-Canada,"2201 Félix-Leclerc (voie de service) nord, Dorval",Montréal,H9P 1J4,45.48306,-73.78861,132.9,159.9,218.9,1,oui,1,2027-01-01 17:32
-Couche-Tard #1094,Couche-Tard,"3865 boul. des Sources, Dollard-des-Ormeaux",Montréal,H9B 2A1,45.490657,-73.80286,132.9,159.9,,1,oui,1,2027-01-01 17:32
-Couche-Tard #1222,Esso,"4090 boul. des Sources, Dollard-des-Ormeaux",Montréal,H9B 2C8,45.493137,-73.807454,132.9,159.9,221.9,1,oui,1,2027-01-01 17:32
-Couche-Tard #254,Petro-Canada,"4700 boul. des Sources, Dollard-des-Ormeaux",Montréal,H8Y 3C7,45.501896,-73.815985,132.9,159.9,221.9,1,oui,1,2027-01-01 17:32
-2328-4425 QUEBEC INC,Ultramar,"9531 Boul. Gouin ouest, MONTRÉAL",Montréal,H8Y 1R2,45.504694,-73.778551,134.9,161.9,208.9,5,,1,2027-01-01 17:32
+BCP IV Service Station LP,Mobil,"1115 rue Saint-Isidore, Saint-Lin–Laurentides",Lanaudière,J5M 2V5,45.866693,-73.756351,130.2,157.9,211.2,1,oui,1,2027-01-01 22:05
+DÉPANNEUR MTO INC,Petro-Canada,"601 J.-Oswald-Forest , Saint-Roch-de-l'Achigan",Lanaudière,J0K 3H0,45.825556,-73.602705,130.4,157.9,221.9,2,,1,2027-01-01 22:05
+9189-0509 QUEBEC INC,Ultramar,"648 Rang du Ruisseau des Anges sud, SAINT-ROCH-DE-L'ACHIGAN",Lanaudière,J0K 3H0,45.832754,-73.641681,130.9,157.9,211.9,3,,1,2027-01-01 22:05
+9267-6873 Québec inc.,Harnois,"5511 boul. Laurier, Terrebonne",Lanaudière,J7M 1C3,45.754523,-73.709969,130.9,156.9,211.9,3,,1,2027-01-01 22:05
+9438-3403 Québec Inc.,Harnois,"1219 rue Principale, Saint-Roch-de-l'Achigan",Lanaudière,J0K 3H0,45.85505,-73.592845,130.9,156.9,221.9,3,,1,2027-01-01 22:05
+9140-7544 Quebec Inc,Ultramar,"495 av. Bethany, LACHUTE",Laurentides,J8H 4A6,45.639704,-74.327358,123.9,150.9,221.9,1,oui,1,2027-01-01 22:05
+9560-9319 QUEBEC Inc.,Ultramar,"131 av. de la Providence, LACHUTE",Laurentides,J8H 3L4,45.660537,-74.348901,123.9,150.9,221.9,1,oui,1,2027-01-01 22:05
+BCP IV Service Station LP,Mobil,"367 rue Principale, Lachute",Laurentides,J8H 2Z7,45.655691,-74.343091,123.9,150.9,219.9,1,oui,1,2027-01-01 22:05
+Couche-Tard #1130,Couche-Tard,"446 av. Bethany, Lachute",Laurentides,J8H 4H4,45.641443,-74.329077,123.9,150.9,221.9,1,oui,1,2027-01-01 22:05
+Couche-Tard #1315,Esso,"334 rue des Érables, Brownsburg-Chatham",Laurentides,J8G 2Y2,45.676793,-74.404475,123.9,150.9,221.9,1,oui,1,2027-01-01 22:05
+Super Gaz ltée #801,Super Gaz,"3033 boul. Cartier ouest, Laval",Laval,H7V 1J3,45.542786,-73.726692,134.9,159.9,210.9,1,oui,1,2027-01-01 22:05
+9397-0358 QUEBEC INC,Petro-Canada,"251 Samson , Laval",Laval,H7X 3E4,45.522435,-73.800243,135.9,161.9,,2,,1,2027-01-01 22:05
+9397-0358 QUEBEC INC,Petro-Canada,"1498 Curé-Labelle , Laval",Laval,H7V 2W1,45.548558,-73.75724,135.9,162.9,218.9,2,,1,2027-01-01 22:05
+9397-0358 QUEBEC INC,Petro-Canada,"4715 Samson , Laval",Laval,H7W 2H6,45.528381,-73.760371,135.9,162.9,,2,,1,2027-01-01 22:05
+Couche-Tard #1231,Esso,"497 boul. des Prairies, Laval",Laval,H7V 1B6,45.541671,-73.715594,135.9,162.9,221.9,2,,1,2027-01-01 22:05
+BCP IV Service Station LP,Mobil,"220 boul. Omer-Marcil, Saint-Jean-sur-Richelieu",Montérégie,J2W 2V1,45.332991,-73.292005,129.9,156.9,216.9,1,oui,1,2027-01-01 22:05
+Dépanneur Chez Dan,Esso,"638 rte 219, Hemmingford (village & canton)",Montérégie,J0L 1H0,45.056453,-73.58454,129.9,157.9,205.9,1,oui,1,2027-01-01 22:05
+Dépanneur Lafleur,Shell,"342 rte 219 sud, Hemmingford (village & canton)",Montérégie,J0L 1H0,45.037907,-73.595789,129.9,157.9,205.9,1,oui,1,2027-01-01 22:05
+Pétroles L.D.J. inc.,Harnois,"70 rue de l'Église nord, Lacolle",Montérégie,J0J 1J0,45.087203,-73.372987,129.9,149.9,205.9,1,oui,1,2027-01-01 22:05
+Place Saint Bernard de Lacolle inc.,Esso,"105 ch. Pleasant Valley sud, Saint-Bernard-de-Lacolle",Montérégie,J0J 1V0,45.068058,-73.458484,129.9,156.9,205.9,1,oui,1,2027-01-01 22:05
+9397-0358 QUEBEC INC,Petro-Canada,"2201 Félix-Leclerc (voie de service) nord, Dorval",Montréal,H9P 1J4,45.48306,-73.78861,132.9,159.9,218.9,1,oui,1,2027-01-01 22:05
+9447-8401 Québec  inc.,Ultramar,"3335 Boul. des Sources, Dollard-des-Ormeaux",Montréal,H9B 1Z8,45.483623,-73.795909,132.9,159.9,,1,oui,1,2027-01-01 22:05
+9462-4970 Québec Inc.,Esso,"2855 boul. des Sources, Dorval",Montréal,H9R 4N3,45.477086,-73.789396,132.9,158.9,218.9,1,oui,1,2027-01-01 22:05
+9563-8854 Québec inc.,Ultramar,"2848 Boul. des Sources, POINTE-CLAIRE",Montréal,H9R 4N2,45.476579,-73.790429,132.9,159.9,218.9,1,oui,1,2027-01-01 22:05
+Couche-Tard #1094,Couche-Tard,"3865 boul. des Sources, Dollard-des-Ormeaux",Montréal,H9B 2A1,45.490657,-73.80286,132.9,159.9,,1,oui,1,2027-01-01 22:05
